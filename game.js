@@ -5,7 +5,7 @@ const CONFIG = {
   questions: [
     { prompt: "Onde foi nosso primeiro encontro?", choices: ["Num café aconchegante", "Numa pizzaria", "Num parque", "Num cinema"], correct: 1, memory: "Foi ali, entre uma fatia e outra, que começou uma das minhas histórias favoritas: a nossa." },
     { prompt: "Qual foi a nossa primeira viagem juntos?", choices: ["Uma escapada para a praia", "Um passeio para a serra", "Caldas Novas", "Uma viagem surpresa"], correct: 2, memory: "Em Caldas Novas, a melhor parte foi poder ficar juntinhos. Eu guardo esse carinho comigo até hoje." },
-    { prompt: "E qual foi o momento em que te pedi em namoro?", choices: ["O nosso pedido de namoro", "O primeiro encontro", "A primeira viagem", "O primeiro beijo"], correct: 0, memory: "Foi quando a nossa história ganhou um novo capítulo — e eu fiquei muito feliz por poder chamar você de minha namorada." }
+    { prompt: "Qual foi o dia mais feliz da minha vida?", choices: ["No nosso primeiro encontro na pizzaria", "Na nossa primeira viagem a Caldas Novas", "No dia do Sim para o pedido de namoro", "Em qualquer dia ao seu lado"], correct: 2, memory: "Foi quando a nossa história ganhou um novo capítulo — e eu fiquei muito feliz por poder chamar você de minha namorada." }
   ],
   letter: [
     "Ana, meu amor,",
